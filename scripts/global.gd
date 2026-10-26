@@ -17,7 +17,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	quota=level*500*time/30*1.25**(level-1)
+	quota=500*time/30*1.5**(level-1)
 
 func spawn_money(amt,position,parent):
 	var x=clampi(amt/100,3,20)

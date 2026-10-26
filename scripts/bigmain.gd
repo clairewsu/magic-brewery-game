@@ -180,9 +180,10 @@ func _on_encounter():
 		await transition("encounter")
 		hide_menu()
 		var encounter=encounter_scene.instantiate()
-		if tutorial and "tutorial_encounter.tres" in tutorials:
-			encounter.data=load("res://resources/tutorials/tutorial_encounter.tres")
-			tutorials.erase("tutorial_encounter.tres")
+		var tutorial1=load("res://resources/tutorials/tutorial_encounter.tres")
+		if tutorial and tutorial1 in tutorials:
+			encounter.data=tutorial1
+			tutorials.erase(tutorial1)
 		else:
 			encounter.data=encounters.pick_random()
 		encounter.add_to_group("event")
@@ -343,6 +344,7 @@ func update_moneys(amt):
 	
 func _on_close():
 	visible1=true
+	$invbutton.show()
 	$invbutton/invbutton.hide()
 	if node==6:
 		node=1

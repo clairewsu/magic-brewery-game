@@ -43,8 +43,8 @@ func _on_start_pressed() -> void:
 	for file_name in ResourceLoader.list_directory("res://resources/"):
 		if file_name.ends_with(".tres") and not DeckManager.book.any(func(r): return r.resource_path == str("res://resources/"+file_name)) and not load("res://resources/"+file_name).rarity=="rare":
 			var file = ResourceLoader.load("res://resources/" + file_name)
-			stuff.append(file)
-	stuff=stuff.filter(func(file):return file not in DeckManager.excluded)
+			if file_name not in DeckManager.excluded:
+				stuff.append(file)
 	var i=0
 	while i<6:
 		var x=randi_range(0,stuff.size()-1)

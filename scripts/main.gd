@@ -164,7 +164,7 @@ func _on_loss(amount:int,pos:Vector2):
 		penalty+=amount
 		popup(pos,amount,"-","normal")
 	for i in effects:
-		if i=="water" or "waterhq":
+		if i=="water" or i=="waterhq":
 			var ing=Global.ingredients.keys().pick_random()
 			var x=3
 			if i=="waterhq":

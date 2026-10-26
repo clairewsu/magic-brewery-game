@@ -6,6 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://hkoqc3nu4ai4" path="res://art/character_models/ari_default.PNG" id="4_pbsgu"]
 [ext_resource type="Texture2D" uid="uid://dudgc53x7ca4w" path="res://art/character_models/estella_default.PNG" id="5_8y5v0"]
 
+[sub_resource type="Resource" id="Resource_pbsgu"]
+script = ExtResource("3_i53jf")
+text = "this is the first encounter I made, it says it will give u a random potion but it's always the same, this is technically not a bug"
+metadata/_custom_type_script = "uid://dtxqdmfssbsvf"
+
 [sub_resource type="Resource" id="Resource_wq072"]
 script = ExtResource("3_i53jf")
 speaker = "ari"
@@ -39,4 +44,4 @@ metadata/_custom_type_script = "uid://dtxqdmfssbsvf"
 [resource]
 script = ExtResource("2_8y5v0")
 bg = ExtResource("1_pbsgu")
-steps = Array[ExtResource("3_i53jf")]([SubResource("Resource_wq072"), SubResource("Resource_wmx04"), SubResource("Resource_s1jug"), SubResource("Resource_tvisu")])
+steps = Array[ExtResource("3_i53jf")]([SubResource("Resource_pbsgu"), SubResource("Resource_wq072"), SubResource("Resource_wmx04"), SubResource("Resource_s1jug"), SubResource("Resource_tvisu")])

@@ -132,7 +132,7 @@ func counttotal(tovalue):
 	$scorecounter.text="base score: %d\npenalty: %d\nround bonus: x%.2f\nquota:%d\nearnings:%d"% [base,penalty,roundmult,Global.quota,int(round(tovalue))]
 
 func updatetotal(totalvalue:float):
-	$scorecounter.text="base score: %d\npenalty: %d\nround bonus: x%.2f\nquota:%d\ntotal:%d"% [base,penalty,roundmult,Global.quota,int(round(totalvalue))]
+	$scorecounter.text="base score: %d\npenalty: %d\nround bonus: x%.2f\nquota:%d\nearnings:%d"% [base,penalty,roundmult,Global.quota,int(round(totalvalue))]
 
 func updatemult(multvalue):
 	$scorecounter.text="base score: %d\npenalty: %d\nround bonus: x%.2f"% [base,penalty,multvalue]
