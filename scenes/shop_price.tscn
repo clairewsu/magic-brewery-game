@@ -4,6 +4,20 @@
 [ext_resource type="Script" uid="uid://bn3kg2k8dha1f" path="res://scripts/shop_price.gd" id="1_bt5t4"]
 [ext_resource type="Texture2D" uid="uid://u2vyoq5ngsyd" path="res://art/salt_icon.PNG" id="2_g711g"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g711g"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vn16d"]
+bg_color = Color(1, 1, 1, 0.5411765)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [node name="Control" type="Control" unique_id=1904190016]
 layout_mode = 3
 anchors_preset = 15
@@ -46,6 +60,14 @@ offset_left = 47.0
 offset_top = 186.0
 offset_right = 84.0
 offset_bottom = 217.0
+theme_override_colors/font_color = Color(0.34, 0.28616667, 0.2754, 1)
+theme_override_colors/font_pressed_color = Color(0.34117648, 0.28627452, 0.27450982, 1)
+theme_override_colors/font_hover_color = Color(0.34117648, 0.28627452, 0.27450982, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.34117648, 0.28627452, 0.27450982, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_g711g")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g711g")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g711g")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vn16d")
 text = "buy"
 
 [node name="amt" type="Label" parent="." unique_id=1540709372]

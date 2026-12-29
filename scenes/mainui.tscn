@@ -5,6 +5,30 @@
 [ext_resource type="Texture2D" uid="uid://dcstsr0glp3nq" path="res://art/recipebook_closed.PNG" id="2_payeh"]
 [ext_resource type="Texture2D" uid="uid://dwwpljs5eee8x" path="res://art/liquids/agenda_button.PNG" id="4_k2m04"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k2m04"]
+bg_color = Color(0.89, 0.8633, 0.78319997, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.68010193, 0.2894809, 0.22030169, 1)
+expand_margin_left = 20.0
+expand_margin_right = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pu7md"]
+bg_color = Color(0.81, 0.771255, 0.7533, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.74, 0.7054667, 0.6882, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 10.0
+expand_margin_right = 10.0
+
 [node name="mainui" type="CanvasLayer" unique_id=2083767084]
 layer = 3
 script = ExtResource("1_hdcb6")
@@ -16,7 +40,14 @@ offset_left = 1005.0
 offset_top = 441.0
 offset_right = 1101.0
 offset_bottom = 499.0
+theme_override_colors/font_color = Color(0.6784314, 0.2901961, 0.21960784, 1)
+theme_override_colors/font_pressed_color = Color(0.6784314, 0.2901961, 0.21960784, 1)
+theme_override_colors/font_hover_color = Color(0.6784314, 0.2901961, 0.21960784, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.6784314, 0.2901961, 0.21960784, 1)
 theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_k2m04")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_k2m04")
+theme_override_styles/hover = SubResource("StyleBoxFlat_k2m04")
 text = "open"
 
 [node name="supplycount" type="Button" parent="." unique_id=303930772]
@@ -24,7 +55,14 @@ offset_left = 986.0
 offset_top = 504.0
 offset_right = 1123.0
 offset_bottom = 554.0
+theme_override_colors/font_color = Color(0.26, 0.24786666, 0.2418, 1)
+theme_override_colors/font_pressed_color = Color(0.25882354, 0.24705882, 0.24313726, 1)
+theme_override_colors/font_hover_color = Color(0.25882354, 0.24705882, 0.24313726, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.25882354, 0.24705882, 0.24313726, 1)
 theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_pu7md")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pu7md")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pu7md")
 text = "supply: 0"
 
 [node name="recipebookbutton" type="Button" parent="." unique_id=1706220111]

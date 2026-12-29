@@ -355,7 +355,8 @@ func _on_close():
 		$ui/event.hide()
 		if tutorial:
 			loadtutorial("open")
-			$ui/open.disabled=true
+			if is_instance_valid(tutorial_tooltip):
+				$ui/open.disabled=true
 		$ui/open.show()
 	else:
 		$ui/event.show()

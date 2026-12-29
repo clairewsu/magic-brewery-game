@@ -12,6 +12,13 @@ size = Vector2(192.5, 369.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xhyn0"]
 size = Vector2(474, 130)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xhyn0"]
+bg_color = Color(0.73, 0.60553503, 0.48909998, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8j7yi"]
 bg_color = Color(0.56, 0.46424, 0.3472, 1)
 
@@ -120,6 +127,9 @@ offset_left = 950.0
 offset_top = 556.0
 offset_right = 1029.0
 offset_bottom = 587.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_xhyn0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xhyn0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xhyn0")
 text = "roll"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1010543972]
